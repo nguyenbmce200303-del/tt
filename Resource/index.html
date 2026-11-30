@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StayNest Homestay Booking</title>
+
+  <!-- Bootstrap 3.3.7 -->
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  
+  <!--Embed your CSS here-->
+  <link rel="stylesheet" href="css/styleindex.css">
+
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar staynest-navbar">
+    <div class="container">
+
+      <div class="navbar-header">
+        <button type="button" class="navbar-toggle collapsed staynest-toggle" data-toggle="collapse" data-target="#navbar-menu">
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+        </button>
+
+        <a class="navbar-brand staynest-brand" href="#">StayNest</a>
+      </div>
+
+      <div class="collapse navbar-collapse" id="navbar-menu">
+        <ul class="nav navbar-nav navbar-right staynest-nav">
+          <li><a href="#">Homestays</a></li>
+          <li><a href="#">Tour Registration</a></li>
+          <li>
+            <a href="#">
+              Booking Cart
+              <span class="badge badge-booking" id="cart-count">0</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </nav>
+  
+  <div class="banner-section">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-12 banner-box">
+          <h1>Find Your Perfect Homestay</h1>
+          <p>Book cozy and beautiful stays for your next vacation.</p>
+          <br>
+          <a href="#" class="btn btn-success btn-lg banner-btn">Explore Stays</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="main-section">
+    <div class="container">
+
+      <div class="row">
+        <div class="col-md-12">
+          <h2 class="section-title">Popular Homestays</h2>
+        </div>
+      </div>
+
+      <div class="row main-grid-row">
+
+        <div class="col-md-7 homestays-col">
+
+          <!-- Homestay 1 -->
+          <div class="homestay-card">
+            <div class="homestay-img-wrap">
+              <img src="images/h3.jpg" alt="Mountain View" class="homestay-img">
+            </div>
+
+            <div class="homestay-info">
+              <div class="homestay-name">Mountain View Cabin</div>
+              <div class="homestay-location">
+                <span class="glyphicon glyphicon-map-marker"></span>
+                Da Lat, Vietnam
+              </div>
+
+              <div class="homestay-desc">
+                Cozy wooden cabin with mountain scenery, fresh air, and modern amenities.
+              </div>
+
+              <div class="homestay-price">$85 / night</div>
+
+              <button class="btn btn-success homestay-btn">Book Now</button>
+            </div>
+          </div>
+
+          <!-- Homestay 2 -->
+          <div class="homestay-card">
+            <div class="homestay-img-wrap">
+              <img src="images/h2.jpg" alt="Beach House" class="homestay-img">
+            </div>
+
+            <div class="homestay-info">
+              <div class="homestay-name">Beachside Villa</div>
+              <div class="homestay-location">
+                <span class="glyphicon glyphicon-map-marker"></span>
+                Da Nang, Vietnam
+              </div>
+
+              <div class="homestay-desc">
+                Relax in a luxurious villa near the beach with ocean views and private pool.
+              </div>
+
+              <div class="homestay-price">$140 / night</div>
+
+              <button class="btn btn-success homestay-btn">Book Now</button>
+            </div>
+          </div>
+
+          <!-- Homestay 3 -->
+          <div class="homestay-card">
+            <div class="homestay-img-wrap">
+              <img src="images/h4.jpg" alt="City Apartment" class="homestay-img">
+            </div>
+
+            <div class="homestay-info">
+              <div class="homestay-name">Modern City Apartment</div>
+              <div class="homestay-location">
+                <span class="glyphicon glyphicon-map-marker"></span>
+                Ho Chi Minh City, Vietnam
+              </div>
+
+              <div class="homestay-desc">
+                Stylish apartment located in the city center with fast WiFi and smart TV.
+              </div>
+
+              <div class="homestay-price">$95 / night</div>
+
+              <button class="btn btn-success homestay-btn">Book Now</button>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Right Column -->
+        <div class="col-md-5 sidebar-col">
+
+          <div class="booking-cart-box">
+            <h3>
+              <span class="glyphicon glyphicon-shopping-cart"></span>
+              Booking Cart
+            </h3>
+
+            <hr>
+
+            <div class="cart-empty">
+              <p>No bookings selected.</p>
+            </div>
+
+            <hr>
+
+            <h4 class="cart-total">
+              Total:
+              <strong>$<span>0</span></strong>
+            </h4>
+
+            <br>
+
+            <button class="btn btn-primary btn-block cart-btn" id="checkout-btn">
+              Confirm Booking
+            </button>
+
+            <button class="btn btn-danger btn-block cart-btn" id="clear-cart-btn">
+              Clear Booking
+            </button>
+
+          </div>
+
+          <div id="tour-registration" class="tour-box">
+
+            <h3>
+              <span class="glyphicon glyphicon-send"></span>
+              Tour Registration
+            </h3>
+
+            <p class="tour-subtitle">
+              Register for exciting local tours during your stay.
+            </p>
+
+            <form id="tour-form">
+
+              <div class="form-group">
+                <label for="fullname">Full Name</label>
+                <input type="text" class="form-control" id="fullname" placeholder="Enter your full name" required>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" class="form-control" id="email" placeholder="Enter your email" required>
+              </div>
+
+              <div class="form-group">
+                <label for="tour-select">Select Tour</label>
+                <select class="form-control" id="tour-select">
+                  <option>Da Lat Mountain Adventure</option>
+                  <option>Da Nang Beach Discovery</option>
+                  <option>Ho Chi Minh City Food Tour</option>
+                  <option>Mekong Delta Experience</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="participants">Participants</label>
+                <input type="number" class="form-control" id="participants" min="1" value="1">
+              </div>
+
+              <div class="form-group">
+                <label for="message">Additional Notes</label>
+                <textarea class="form-control" id="message" rows="4" placeholder="Any special requests..."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-success btn-block tour-submit-btn">
+                Register Tour
+              </button>
+
+            </form>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+  
+  <div class="reviews-section">
+    <div class="container">
+
+      <div class="row">
+        <div class="col-md-12">
+          <h2 class="section-title reviews-title">Customer Reviews</h2>
+        </div>
+      </div>
+
+      <div class="row reviews-row">
+
+        <div class="col-md-4 review-col">
+          <div class="review-card">
+            <img src="images/f1.jpg" alt="Homestay" class="review-avatar">
+            <h4 class="review-name">Hyun Bin</h4>
+            <p class="review-quote">
+              "Amazing service and beautiful homestays. The booking process was very easy."
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-4 review-col">
+          <div class="review-card">
+            <img src="images/f2.jpg" alt="Homestay" class="review-avatar">
+            <h4 class="review-name">Park Min Young</h4>
+            <p class="review-quote">
+              "The mountain cabin experience was unforgettable. Highly recommended!"
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-4 review-col">
+          <div class="review-card">
+            <img src="images/f3.jpg" alt="Homestay" class="review-avatar">
+            <h4 class="review-name">Son Ye Jin</h4>
+            <p class="review-quote">
+              "Luxury rooms, friendly support, and excellent locations across Vietnam."
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+  
+  <!-- Footer -->
+  <footer class="footer-section">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-12 footer-box">
+          <p>© 2026 StayNest Homestay Booking. All rights reserved.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+ 
+  <!-- jQuery -->
+  <script src="js/Jquery.js"></script>
+
+  <!-- Bootstrap JS -->
+  <script src="js/bootstrap.min.js"></script>
+
+</body>
+</html>

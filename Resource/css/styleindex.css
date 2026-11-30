@@ -1,0 +1,383 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #eef3f7;
+  color: #2c3e50;
+  font-family: Arial, Helvetica, sans-serif;
+  overflow-x: hidden;
+}
+
+.grid-12 {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 20px;
+}
+
+.col-1 { grid-column: span 1; }
+.col-2 { grid-column: span 2; }
+.col-3 { grid-column: span 3; }
+.col-4 { grid-column: span 4; }
+.col-5 { grid-column: span 5; }
+.col-6 { grid-column: span 6; }
+.col-7 { grid-column: span 7; }
+.col-8 { grid-column: span 8; }
+.col-9 { grid-column: span 9; }
+.col-10 { grid-column: span 10; }
+.col-11 { grid-column: span 11; }
+.col-12 { grid-column: span 12; }
+
+.staynest-navbar {
+  margin-bottom: 0;
+  background-color: #ffffff;
+  border: none;
+  border-bottom: 1px solid #dce4ec;
+  border-radius: 0;
+  padding: 8px 0;
+}
+
+.staynest-brand {
+  color: #1677b3 !important;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.staynest-brand:hover {
+  color: #0f5a88 !important;
+}
+
+.staynest-nav > li > a {
+  color: #34495e !important;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 12px 15px;
+}
+
+.staynest-nav > li > a:hover,
+.staynest-nav > li > a:focus {
+  color: #1677b3 !important;
+  background-color: transparent !important;
+}
+
+.badge-booking {
+  background-color: #2e86de;
+  color: #ffffff;
+  margin-left: 4px;
+}
+
+.banner-section {
+  background: linear-gradient(135deg, #1b6ca8 0%, #145382 100%);
+  color: #ffffff;
+  padding: 64px 15px;
+}
+
+.banner-box {
+  max-width: 760px;
+}
+
+.banner-box h1 {
+  margin-top: 0;
+  margin-bottom: 12px;
+  font-size: 40px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.banner-box p {
+  margin-bottom: 14px;
+  font-size: 17px;
+  color: #e6f2fa;
+}
+
+.banner-btn {
+  background-color: #4caf50;
+  border-color: #4caf50;
+  padding: 10px 22px;
+  font-size: 15px;
+  border-radius: 5px;
+}
+
+.banner-btn:hover {
+  background-color: #43a047;
+  border-color: #43a047;
+}
+
+.main-section {
+  padding: 40px 0 24px 0;
+}
+
+.section-title {
+  margin-top: 0;
+  margin-bottom: 24px;
+  font-size: 28px;
+  font-weight: 700;
+  color: #1f2d3d;
+}
+
+.reviews-title {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.homestay-card {
+  display: flex;
+  align-items: flex-start;
+  background-color: #ffffff;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 22px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+  gap: 20px;
+}
+
+.homestay-img-wrap {
+  flex: 0 0 250px;
+  width: 250px;
+}
+
+.homestay-img {
+  display: block;
+  width: 100%;
+  height: 175px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.homestay-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.homestay-name {
+  font-size: 21px;
+  font-weight: 700;
+  color: #1f2d3d;
+  margin-bottom: 6px;
+}
+
+.homestay-location {
+  font-size: 13px;
+  color: #6c7a89;
+  margin-bottom: 10px;
+}
+
+.homestay-location .glyphicon {
+  margin-right: 4px;
+}
+
+.homestay-desc {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #4a5568;
+  margin-bottom: 12px;
+}
+
+.homestay-price {
+  font-size: 18px;
+  font-weight: 700;
+  color: #2e9e44;
+  margin-bottom: 12px;
+}
+
+.homestay-btn {
+  background-color: #4caf50;
+  border-color: #4caf50;
+  padding: 6px 14px;
+  font-size: 13px;
+  border-radius: 4px;
+}
+
+.homestay-btn:hover {
+  background-color: #43a047;
+  border-color: #43a047;
+}
+
+.booking-cart-box,
+.tour-box {
+  background-color: #ffffff;
+  border-radius: 8px;
+  padding: 22px;
+  margin-bottom: 22px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+.booking-cart-box h3,
+.tour-box h3 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  font-size: 20px;
+  font-weight: 700;
+  color: #1f2d3d;
+}
+
+.booking-cart-box h3 .glyphicon,
+.tour-box h3 .glyphicon {
+  margin-right: 6px;
+}
+
+.cart-empty p {
+  margin: 8px 0;
+  color: #7f8c8d;
+  font-size: 14px;
+}
+
+.cart-total {
+  margin: 10px 0 4px 0;
+  font-size: 17px;
+  font-weight: 700;
+  color: #1f2d3d;
+}
+
+.cart-btn {
+  margin-bottom: 10px;
+  padding: 8px 12px;
+  font-weight: 600;
+  border-radius: 4px;
+}
+
+.tour-subtitle {
+  font-size: 13px;
+  color: #6c7a89;
+  margin-bottom: 16px;
+}
+
+.tour-box label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.tour-submit-btn {
+  background-color: #4caf50;
+  border-color: #4caf50;
+  padding: 9px 14px;
+  font-weight: 600;
+  border-radius: 4px;
+}
+
+.tour-submit-btn:hover {
+  background-color: #43a047;
+  border-color: #43a047;
+}
+
+.reviews-section {
+  padding: 20px 0 44px 0;
+}
+
+.review-card {
+  background-color: #ffffff;
+  border-radius: 8px;
+  padding: 24px 18px;
+  margin-bottom: 20px;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+  height: 100%;
+}
+
+.review-avatar {
+  display: block;
+  width: 96px;
+  height: 96px;
+  margin: 0 auto 14px auto;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.review-name {
+  margin-top: 0;
+  margin-bottom: 8px;
+  font-size: 16px;
+  font-weight: 700;
+  color: #1b6ca8;
+}
+
+.review-quote {
+  margin-bottom: 0;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #55606e;
+}
+
+.footer-section {
+  background-color: #222629;
+  color: #f1f3f5;
+  padding: 24px 15px;
+}
+
+.footer-box p {
+  margin: 0;
+  text-align: center;
+  font-size: 13px;
+}
+
+@media (max-width: 991px) {
+  .main-grid-row {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .homestays-col {
+    order: 1;
+  }
+
+  .sidebar-col {
+    order: 2;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .booking-cart-box {
+    order: 1;
+  }
+
+  .tour-box {
+    order: 2;
+  }
+}
+
+@media (max-width: 767px) {
+  .staynest-toggle {
+    border-color: #555555;
+    background-color: #2b2f33;
+  }
+
+  .staynest-toggle .icon-bar {
+    background-color: #ffffff;
+  }
+
+  .banner-section {
+    text-align: center;
+    padding: 44px 15px;
+  }
+
+  .banner-box h1 {
+    font-size: 28px;
+  }
+
+  .banner-box p {
+    font-size: 14px;
+  }
+
+  .section-title {
+    text-align: center;
+    font-size: 24px;
+  }
+
+  .homestay-card {
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .homestay-img-wrap {
+    width: 100%;
+    flex: none;
+  }
+
+  .homestay-img {
+    height: 190px;
+  }
+}
